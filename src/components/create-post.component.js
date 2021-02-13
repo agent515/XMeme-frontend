@@ -40,7 +40,7 @@ export default class CreatePost extends Component {
     onChangeCaption(e) {
         this.setState({
             caption: e.target.value,
-            isValidCaption: this.state.caption.length >= 1 && this.state.caption.length <= 500
+            isValidCaption: this.state.caption.length >= 1 && this.state.caption.length <= 300
         });
     }
 
@@ -112,7 +112,7 @@ export default class CreatePost extends Component {
                     <div className="form-group">
                         <label>Caption: </label>
                         <input type="text" className="form-control" value={this.state.caption} onChange={this.onChangeCaption}/>
-                        <div style={ !this.state.isValidCaption ? { "color" : "#C70039" }: {}}>{ this.state.caption.length } / 500</div>
+                        <div style={ !this.state.isValidCaption ? { "color" : "#C70039" }: {}}>{ this.state.caption.length } / 300</div>
                     </div>
                     <div className="form-group">
                         <label>Url: </label>
